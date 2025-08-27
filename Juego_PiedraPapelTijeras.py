@@ -9,7 +9,7 @@ print(LINEA)
 print()
 print("--REGLAS DEL JUEGO--")
 
-x = input("¿Te sabes como se juega piedra papel o tijeras? (s/n)")
+x = input("¿Sabes como se juega piedra papel o tijeras? (s/n)")
 
 if x == "s": 
     print(GREEN, end=""); print("¡Perfecto! sigamos con las otras reglas"); print(RESET, end="")
@@ -25,7 +25,7 @@ Este juego solo se puede jugar de a dos.
         """)
     
 else:
-    print(YELLOW, end=""); print("No se entendio lo ingresado, asi que se asumira que si sabe jugar"); print(RESET, end=""
+    print(YELLOW, end=""); print("No se entendio lo ingresado, asi que se asumira que si sabe jugar"); print(RESET, end="")
     
 print()
 
